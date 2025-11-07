@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mi Primera Web</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body> 
+    <div class="container">
+        <h1>Formulario de Contacto</h1>
+        <form action="/formulario">
+            <label for="nombre">Nombre:</label>
+            <input type="text" id="nombre" name="nombre">
+            
+            <label for="apellido">Apellido:</label>
+            <input type="text" id="apellido" name="apellido">
+            
+            <label for="contraseña">Contraseña:</label>
+            <input type="password" id="contraseña" name="contraseña">
+            
+            <label for="comentario">Comentario:</label>
+            <textarea id="comentario" name="comentario" cols="30" rows="10"></textarea>
+            
+            <input type="submit" value="Enviar">
+        </form>
+        <hr>
+        <div id="message-container"></div> <!-- Contenedor para mensajes de éxito/error -->
+        <h2>Información Adicional</h2>
+        <p>Dato Importante: India ha superado a China como el país más poblado del mundo.</p>
+        <p>
+            <span style="color:blue">Un texto para mostrar lo importante que es la alimentación diaria.</span>
+        </p>
+        <a target="_blank" href="https://google.com">Más información en Google</a>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
